@@ -7,5 +7,6 @@ pluggy==1.7.0
 Pygments==2.21.0
 pytest==9.2.0
 pytest-playwright==0.10.0
+python-dotenv==1.2.4
 python-slugify==9.2.1
 text-unidecode==1.3
